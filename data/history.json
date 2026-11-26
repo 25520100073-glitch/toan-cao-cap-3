@@ -190,5 +190,17 @@
     "last_click_device": "N/A",
     "last_click_os": "N/A",
     "last_click_browser": "N/A"
+  },
+  {
+    "timestamp": "2026-11-26T21:03:39Z",
+    "date_vn": "04:03:39 27/11/2026",
+    "total_clicks": 12,
+    "real_users": 12,
+    "bot_blocked": 0,
+    "human_rate": "100%",
+    "last_click_time": "N/A",
+    "last_click_device": "N/A",
+    "last_click_os": "N/A",
+    "last_click_browser": "N/A"
   }
 ]
